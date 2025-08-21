@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+mlruns/
+data/
+*.png
+*.joblib
+*.pt
+*.onnx
+.DS_Store
