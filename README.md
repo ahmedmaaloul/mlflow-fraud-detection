@@ -136,4 +136,4 @@ http://127.0.0.1:1234/invocations
 
 ---
 
-👨‍💻 Author: [Ahmed Maaloul](https://github.com/ahmedmaaloul)
+🧑🏻‍💻 Author: [Ahmed Maaloul](https://github.com/ahmedmaaloul)
